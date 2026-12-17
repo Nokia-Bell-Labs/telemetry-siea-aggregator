@@ -1,0 +1,29 @@
+# Copyright 2026 Nokia  
+# Licensed under the BSD 3-Clause License.  
+# SPDX-License-Identifier: BSD-3-Clause  
+  
+'''  
+@author: Joerg.Abendroth  
+'''
+
+# example log file up to proper start of aggregator
+2025-12-04 08:50:39,013 INFO: Options:
+               --log: ./logs/aggregator.log
+             --trace: INFO
+               --cfg: ./cfg/aggregator_pc.cfg
+             --timer: 25
+              --name: aggregator
+2025-12-04 08:50:39,013 INFO: ./cfg/aggregator_pc.cfg
+2025-12-04 08:50:39,027 INFO: <BrokerConnection node_id=bootstrap-0 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: connecting to 192.168.1.228:9092 [('192.168.1.228', 9092) IPv4]
+2025-12-04 08:50:39,027 INFO: Probing node bootstrap-0 broker version
+2025-12-04 08:50:39,043 INFO: <BrokerConnection node_id=bootstrap-0 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: Connection complete.
+2025-12-04 08:50:39,163 INFO: Broker version identified as 2.5.0
+2025-12-04 08:50:39,163 INFO: Set configuration api_version=(2, 5, 0) to skip auto check_version requests on startup
+2025-12-04 08:50:39,164 WARNING: group_id is None: disabling auto-commit.
+2025-12-04 08:50:39,164 INFO: Updating subscribed topics to: ['radEvent4SIEA', 'nadEvent4SIEA', 'nadObservation4SIEA', 'ResetEvent', 'StartMaintenance', 'EndMaintenance']
+2025-12-04 08:50:39,164 INFO: good config file
+2025-12-04 08:50:39,166 INFO: listening for raw events
+2025-12-04 08:51:39,246 INFO: Updated partition assignment: [TopicPartition(topic='radEvent4SIEA', partition=0), TopicPartition(topic='radEvent4SIEA', partition=1), TopicPartition(topic='radEvent4SIEA', partition=2), TopicPartition(topic='EndMaintenance', partition=0), TopicPartition(topic='EndMaintenance', partition=1), TopicPartition(topic='EndMaintenance', partition=2), TopicPartition(topic='StartMaintenance', partition=0), TopicPartition(topic='StartMaintenance', partition=1), TopicPartition(topic='StartMaintenance', partition=2), TopicPartition(topic='ResetEvent', partition=0), TopicPartition(topic='ResetEvent', partition=1), TopicPartition(topic='ResetEvent', partition=2), TopicPartition(topic='nadObservation4SIEA', partition=0), TopicPartition(topic='nadObservation4SIEA', partition=1), TopicPartition(topic='nadObservation4SIEA', partition=2), TopicPartition(topic='nadEvent4SIEA', partition=0), TopicPartition(topic='nadEvent4SIEA', partition=1), TopicPartition(topic='nadEvent4SIEA', partition=2)]
+2025-12-04 08:51:39,248 INFO: <BrokerConnection node_id=1 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: connecting to 192.168.1.228:9092 [('192.168.1.228', 9092) IPv4]
+2025-12-04 08:51:39,355 INFO: <BrokerConnection node_id=1 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: Connection complete.
+2025-12-04 08:51:39,357 INFO: <BrokerConnection node_id=bootstrap-0 host=192.168.1.228:9092 <connected> [IPv4 ('192.168.1.228', 9092)]>: Closing connection.
